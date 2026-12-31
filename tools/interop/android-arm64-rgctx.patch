@@ -1,0 +1,12 @@
+--- a/mono/mini/tramp-arm64.c
++++ b/mono/mini/tramp-arm64.c
+@@ -365,7 +365,8 @@
+ mono_arch_get_static_rgctx_trampoline (gpointer arg, gpointer addr)
+ {
+ 	guint8 *code, *start;
+-	guint32 buf_len = 32;
++	/* Two full-width immediates (MOVZ and up to three MOVK each) and BR. */
++	guint32 buf_len = (4 + 4 + 1) * 4;
+ 	MonoDomain *domain = mono_domain_get ();
+ 
+ 	start = code = mono_domain_code_reserve (domain, buf_len);

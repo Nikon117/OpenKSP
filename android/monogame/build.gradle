@@ -1,0 +1,38 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.7.3' }
+}
+apply plugin: 'com.android.application'
+repositories { google(); mavenCentral() }
+def export = file(project.property('unityExport'))
+android {
+    namespace 'com.unity3d.player'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'org.openksp.monogame'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '0.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main {
+        manifest.srcFile 'AndroidManifest.xml'
+        java.srcDirs = [file('java')]
+        res.srcDirs = [new File(export, 'launcher/src/main/res')]
+        assets.srcDirs = [file('assets'), file(project.hasProperty('embedLocalCache') ? 'compat' : 'runtime-index')]
+        jniLibs.srcDirs = [file('jniLibs')]
+    }
+    androidResources { noCompress += ['unity3d', 'ress', 'resS', 'resource', 'assets', 'obb'] }
+    packaging {
+        jniLibs {
+            keepDebugSymbols += ['**/*.so']
+            useLegacyPackaging = true
+        }
+    }
+}
+dependencies { implementation files(new File(export, 'unityLibrary/libs/unity-classes.jar')) }

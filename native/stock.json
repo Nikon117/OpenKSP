@@ -1,0 +1,62 @@
+[
+  {
+    "path": "GameData/Squad/Plugins/KSPSteamCtrlr.dll",
+    "sha256": "1675FA4FCB61D014EB1BABE7EED703E7F76A1008537EE57CA7CEC65CD9FF94AC"
+  },
+  {
+    "path": "KSP_Data/Managed/Assembly-CSharp-firstpass.dll",
+    "sha256": "A8427307DE9B3CE3AC55D25777F0E179B45E0E63A29D262065265ED872A42A27"
+  },
+  {
+    "path": "KSP_Data/Managed/Assembly-CSharp.dll",
+    "sha256": "AA081A35615A3B05DE653FBA7C29945336AD6C037F6B451665A07A4E60585AD1"
+  },
+  {
+    "path": "KSP_Data/Managed/Ionic.Zip.dll",
+    "sha256": "3B3E541682E48F3FD2872F85A06278DA2F3E7877EE956DA89B90D732A1EAA0BD"
+  },
+  {
+    "path": "KSP_Data/Managed/KSPAssets.XmlSerializers.dll",
+    "sha256": "7808A0908AF03FC5188AD8AE97A64EB1822A0CF1975400A54ED9E1C96892DAA3"
+  },
+  {
+    "path": "KSP_Data/Managed/KSPAssets.dll",
+    "sha256": "7E49FCB23FB5B5FA4376CF04C48958744FFE59A2A11D0A90CDD85FB43BB7C304"
+  },
+  {
+    "path": "KSP_Data/Managed/KSPTrackIR.dll",
+    "sha256": "AA7D10DACD2644D313FFACBE40E4ACD6270A1E1F71660F119A34F88F9989A7A7"
+  },
+  {
+    "path": "KSP_Data/Managed/Mono.Cecil.dll",
+    "sha256": "BBAD0E3A0BE79D9162411A1E716C94D5A016C293CCE28A04FE228555C6CF444A"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.Analytics.DataPrivacy.dll",
+    "sha256": "0CE70E98A2F018EB100413B3B5C48142A1B56BF66C3BB0765A427B7F31D486F1"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.Analytics.StandardEvents.dll",
+    "sha256": "FB7E7CCD2311CD5B0BBCE1EED55A0473A87424E8C28727B5E8890273D0E8DD11"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.Analytics.Tracker.dll",
+    "sha256": "BE5D2E75C2CFBE01790D58F74F917588A2071C2FB4E816F380BE18FFEFFCEBD9"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.RenderPipelines.Core.Runtime.dll",
+    "sha256": "AE1E128E19EA9F07F8253CD4CB21D8DC20E169630CBB827020605B59C0B2F935"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.RenderPipelines.Core.ShaderLibrary.dll",
+    "sha256": "B9E4C6BE26E3B189B949C042A94FDDA8828391ABEB321263DBBF94C353F7F78F"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll",
+    "sha256": "5E0648DF78A1456AB75492CA8D9EAE87F56E7B68521130842D19073A192A725A"
+  },
+  {
+    "path": "KSP_Data/Managed/Unity.Timeline.dll",
+    "sha256": "2B1419FDDF00D185E5CCD5489FF9CCEC678C91BFDDD7982678E1837F3603367F"
+  }
+]

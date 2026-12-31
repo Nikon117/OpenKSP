@@ -1,0 +1,30 @@
+--- a/mono/metadata/w32file-unix.c
++++ b/mono/metadata/w32file-unix.c
+@@ -729,3 +729,27 @@ _wapi_io_scandir (const gchar *dirname, const gchar *pattern, gchar ***namelist)
++#if defined(ANDROID)
++		/* Android may allow lookup in a system directory but deny listing it.
++		 * A literal basename needs no enumeration. Leave wildcards and mapped
++		 * case handling to the normal search, and preserve lookup errors. */
++		if ((errnum == EACCES || errnum == EPERM) && !IS_PORTABILITY_CASE &&
++		    pattern [0] && !strpbrk (pattern, "*?[]/\\") &&
++		    strcmp (pattern, ".") && strcmp (pattern, "..")) {
++			struct stat st;
++			gchar *path = g_build_filename (dirname, pattern, NULL);
++			/* Match find_next, including its treatment of dangling symlinks. */
++			result = _wapi_stat (path, &st);
++			if (result == -1 && errno == ENOENT)
++				result = _wapi_lstat (path, &st);
++			errnum = errno;
++			g_free (path);
++			if (result == 0) {
++				*namelist = g_new0 (gchar *, 2);
++				(*namelist) [0] = g_strdup (pattern);
++				return 1;
++			}
++			if (errnum == ENOENT)
++				return 0;
++		}
++#endif
+ 		errno = errnum;
+ 		return -1;
+ 	}

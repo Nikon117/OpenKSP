@@ -1,0 +1,2031 @@
+{
+  "version": 1,
+  "width": 2048,
+  "height": 2048,
+  "cell": 120,
+  "entries": [
+    {
+      "id": "settings",
+      "kind": "action",
+      "binding": "",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "id": "stage",
+      "kind": "action",
+      "binding": "LAUNCH_STAGES",
+      "x": 120,
+      "y": 0
+    },
+    {
+      "id": "aircraft",
+      "kind": "action",
+      "binding": "",
+      "x": 240,
+      "y": 0
+    },
+    {
+      "id": "gear",
+      "kind": "action",
+      "binding": "LANDING_GEAR",
+      "x": 360,
+      "y": 0
+    },
+    {
+      "id": "brakes",
+      "kind": "action",
+      "binding": "BRAKES",
+      "x": 480,
+      "y": 0
+    },
+    {
+      "id": "target",
+      "kind": "action",
+      "binding": "CAMERA_NEXT",
+      "x": 600,
+      "y": 0
+    },
+    {
+      "id": "orbit",
+      "kind": "action",
+      "binding": "MAP_VIEW_TOGGLE",
+      "x": 720,
+      "y": 0
+    },
+    {
+      "id": "rollLeft",
+      "kind": "action",
+      "binding": "ROLL_LEFT",
+      "x": 840,
+      "y": 0
+    },
+    {
+      "id": "rollRight",
+      "kind": "action",
+      "binding": "ROLL_RIGHT",
+      "x": 960,
+      "y": 0
+    },
+    {
+      "id": "warpUp",
+      "kind": "action",
+      "binding": "TIME_WARP_INCREASE",
+      "x": 1080,
+      "y": 0
+    },
+    {
+      "id": "warpDown",
+      "kind": "action",
+      "binding": "TIME_WARP_DECREASE",
+      "x": 1200,
+      "y": 0
+    },
+    {
+      "id": "warpStop",
+      "kind": "action",
+      "binding": "TIME_WARP_STOP",
+      "x": 1320,
+      "y": 0
+    },
+    {
+      "id": "helmet",
+      "kind": "action",
+      "binding": "EVA_Helmet",
+      "x": 1440,
+      "y": 0
+    },
+    {
+      "id": "sas",
+      "kind": "action",
+      "binding": "SAS_TOGGLE",
+      "x": 1560,
+      "y": 0
+    },
+    {
+      "id": "rcs",
+      "kind": "action",
+      "binding": "RCS_TOGGLE",
+      "x": 1680,
+      "y": 0
+    },
+    {
+      "id": "lights",
+      "kind": "action",
+      "binding": "HEADLIGHT_TOGGLE",
+      "x": 1800,
+      "y": 0
+    },
+    {
+      "id": "abort",
+      "kind": "action",
+      "binding": "AbortActionGroup",
+      "x": 1920,
+      "y": 0
+    },
+    {
+      "id": "launch",
+      "kind": "action",
+      "binding": "",
+      "x": 0,
+      "y": 120
+    },
+    {
+      "id": "docking",
+      "kind": "action",
+      "binding": "UIMODE_DOCKING",
+      "x": 120,
+      "y": 120
+    },
+    {
+      "id": "navball",
+      "kind": "action",
+      "binding": "NAVBALL_TOGGLE",
+      "x": 240,
+      "y": 120
+    },
+    {
+      "id": "precision",
+      "kind": "action",
+      "binding": "PRECISION_CTRL",
+      "x": 360,
+      "y": 120
+    },
+    {
+      "id": "camera",
+      "kind": "action",
+      "binding": "CAMERA_MODE",
+      "x": 480,
+      "y": 120
+    },
+    {
+      "id": "rendezvous",
+      "kind": "action",
+      "binding": "",
+      "x": 600,
+      "y": 120
+    },
+    {
+      "id": "chute",
+      "kind": "action",
+      "binding": "EVA_ChuteDeploy",
+      "x": 720,
+      "y": 120
+    },
+    {
+      "id": "ladder",
+      "kind": "action",
+      "binding": "EVA_Board",
+      "x": 840,
+      "y": 120
+    },
+    {
+      "id": "walk",
+      "kind": "action",
+      "binding": "EVA_forward",
+      "x": 960,
+      "y": 120
+    },
+    {
+      "id": "jetpack",
+      "kind": "action",
+      "binding": "EVA_TogglePack",
+      "x": 1080,
+      "y": 120
+    },
+    {
+      "id": "throttle",
+      "kind": "action",
+      "binding": "AXIS_THROTTLE",
+      "x": 1200,
+      "y": 120
+    },
+    {
+      "id": "full",
+      "kind": "action",
+      "binding": "THROTTLE_FULL",
+      "x": 1320,
+      "y": 120
+    },
+    {
+      "id": "cutoff",
+      "kind": "action",
+      "binding": "THROTTLE_CUTOFF",
+      "x": 1440,
+      "y": 120
+    },
+    {
+      "id": "up",
+      "kind": "action",
+      "binding": "TRANSLATE_UP",
+      "x": 1560,
+      "y": 120
+    },
+    {
+      "id": "right",
+      "kind": "action",
+      "binding": "TRANSLATE_RIGHT",
+      "x": 1680,
+      "y": 120
+    },
+    {
+      "id": "down",
+      "kind": "action",
+      "binding": "TRANSLATE_DOWN",
+      "x": 1800,
+      "y": 120
+    },
+    {
+      "id": "left",
+      "kind": "action",
+      "binding": "TRANSLATE_LEFT",
+      "x": 1920,
+      "y": 120
+    },
+    {
+      "id": "forward",
+      "kind": "action",
+      "binding": "TRANSLATE_FWD",
+      "x": 0,
+      "y": 240
+    },
+    {
+      "id": "backward",
+      "kind": "action",
+      "binding": "TRANSLATE_BACK",
+      "x": 120,
+      "y": 240
+    },
+    {
+      "id": "axisUp",
+      "kind": "action",
+      "binding": "PITCH_UP",
+      "x": 240,
+      "y": 240
+    },
+    {
+      "id": "axisDown",
+      "kind": "action",
+      "binding": "PITCH_DOWN",
+      "x": 360,
+      "y": 240
+    },
+    {
+      "id": "axisLeft",
+      "kind": "action",
+      "binding": "YAW_LEFT",
+      "x": 480,
+      "y": 240
+    },
+    {
+      "id": "axisRight",
+      "kind": "action",
+      "binding": "YAW_RIGHT",
+      "x": 600,
+      "y": 240
+    },
+    {
+      "id": "focus",
+      "kind": "action",
+      "binding": "",
+      "x": 720,
+      "y": 240
+    },
+    {
+      "id": "expand",
+      "kind": "action",
+      "binding": "",
+      "x": 840,
+      "y": 240
+    },
+    {
+      "id": "group",
+      "kind": "action",
+      "binding": "",
+      "x": 960,
+      "y": 240
+    },
+    {
+      "id": "keyboard",
+      "kind": "action",
+      "binding": "",
+      "x": 1080,
+      "y": 240
+    },
+    {
+      "id": "pin",
+      "kind": "action",
+      "binding": "",
+      "x": 1200,
+      "y": 240
+    },
+    {
+      "id": "save",
+      "kind": "action",
+      "binding": "QUICKSAVE",
+      "x": 1320,
+      "y": 240
+    },
+    {
+      "id": "load",
+      "kind": "action",
+      "binding": "QUICKLOAD",
+      "x": 1440,
+      "y": 240
+    },
+    {
+      "id": "undo",
+      "kind": "action",
+      "binding": "",
+      "x": 1560,
+      "y": 240
+    },
+    {
+      "id": "redo",
+      "kind": "action",
+      "binding": "",
+      "x": 1680,
+      "y": 240
+    },
+    {
+      "id": "rotate",
+      "kind": "action",
+      "binding": "Editor_modeRotate",
+      "x": 1800,
+      "y": 240
+    },
+    {
+      "id": "move",
+      "kind": "action",
+      "binding": "Editor_modeOffset",
+      "x": 1920,
+      "y": 240
+    },
+    {
+      "id": "place",
+      "kind": "action",
+      "binding": "Editor_modePlace",
+      "x": 0,
+      "y": 360
+    },
+    {
+      "id": "rootPart",
+      "kind": "action",
+      "binding": "Editor_modeRoot",
+      "x": 120,
+      "y": 360
+    },
+    {
+      "id": "snap",
+      "kind": "action",
+      "binding": "Editor_toggleAngleSnap",
+      "x": 240,
+      "y": 360
+    },
+    {
+      "id": "mirror",
+      "kind": "action",
+      "binding": "Editor_toggleSymMethod",
+      "x": 360,
+      "y": 360
+    },
+    {
+      "id": "symmetry",
+      "kind": "action",
+      "binding": "Editor_toggleSymMode",
+      "x": 480,
+      "y": 360
+    },
+    {
+      "id": "trash",
+      "kind": "action",
+      "binding": "",
+      "x": 600,
+      "y": 360
+    },
+    {
+      "id": "search",
+      "kind": "action",
+      "binding": "Editor_partSearch",
+      "x": 720,
+      "y": 360
+    },
+    {
+      "id": "plus",
+      "kind": "action",
+      "binding": "",
+      "x": 840,
+      "y": 360
+    },
+    {
+      "id": "minus",
+      "kind": "action",
+      "binding": "",
+      "x": 960,
+      "y": 360
+    },
+    {
+      "id": "close",
+      "kind": "action",
+      "binding": "",
+      "x": 1080,
+      "y": 360
+    },
+    {
+      "id": "check",
+      "kind": "action",
+      "binding": "",
+      "x": 1200,
+      "y": 360
+    },
+    {
+      "id": "copy",
+      "kind": "action",
+      "binding": "",
+      "x": 1320,
+      "y": 360
+    },
+    {
+      "id": "sliders",
+      "kind": "action",
+      "binding": "",
+      "x": 1440,
+      "y": 360
+    },
+    {
+      "id": "hide",
+      "kind": "action",
+      "binding": "TOGGLE_UI",
+      "x": 1560,
+      "y": 360
+    },
+    {
+      "id": "pause",
+      "kind": "action",
+      "binding": "PAUSE",
+      "x": 1680,
+      "y": 360
+    },
+    {
+      "id": "menu",
+      "kind": "action",
+      "binding": "",
+      "x": 1800,
+      "y": 360
+    },
+    {
+      "id": "color",
+      "kind": "action",
+      "binding": "",
+      "x": 1920,
+      "y": 360
+    },
+    {
+      "id": "resize",
+      "kind": "action",
+      "binding": "",
+      "x": 0,
+      "y": 480
+    },
+    {
+      "id": "action1",
+      "kind": "action",
+      "binding": "CustomActionGroup1",
+      "x": 120,
+      "y": 480
+    },
+    {
+      "id": "action2",
+      "kind": "action",
+      "binding": "CustomActionGroup2",
+      "x": 240,
+      "y": 480
+    },
+    {
+      "id": "action3",
+      "kind": "action",
+      "binding": "CustomActionGroup3",
+      "x": 360,
+      "y": 480
+    },
+    {
+      "id": "action4",
+      "kind": "action",
+      "binding": "CustomActionGroup4",
+      "x": 480,
+      "y": 480
+    },
+    {
+      "id": "action5",
+      "kind": "action",
+      "binding": "CustomActionGroup5",
+      "x": 600,
+      "y": 480
+    },
+    {
+      "id": "action6",
+      "kind": "action",
+      "binding": "CustomActionGroup6",
+      "x": 720,
+      "y": 480
+    },
+    {
+      "id": "action7",
+      "kind": "action",
+      "binding": "CustomActionGroup7",
+      "x": 840,
+      "y": 480
+    },
+    {
+      "id": "action8",
+      "kind": "action",
+      "binding": "CustomActionGroup8",
+      "x": 960,
+      "y": 480
+    },
+    {
+      "id": "action9",
+      "kind": "action",
+      "binding": "CustomActionGroup9",
+      "x": 1080,
+      "y": 480
+    },
+    {
+      "id": "action10",
+      "kind": "action",
+      "binding": "CustomActionGroup10",
+      "x": 1200,
+      "y": 480
+    },
+    {
+      "id": "sasHold",
+      "kind": "action",
+      "binding": "SAS_HOLD",
+      "x": 1320,
+      "y": 480
+    },
+    {
+      "id": "stagingMode",
+      "kind": "action",
+      "binding": "UIMODE_STAGING",
+      "x": 1440,
+      "y": 480
+    },
+    {
+      "id": "dockMode",
+      "kind": "action",
+      "binding": "Docking_toggleRotLin",
+      "x": 1560,
+      "y": 480
+    },
+    {
+      "id": "wheel_up",
+      "kind": "action",
+      "binding": "WHEEL_THROTTLE_UP",
+      "x": 1680,
+      "y": 480
+    },
+    {
+      "id": "wheel_down",
+      "kind": "action",
+      "binding": "WHEEL_THROTTLE_DOWN",
+      "x": 1800,
+      "y": 480
+    },
+    {
+      "id": "wheel_left",
+      "kind": "action",
+      "binding": "WHEEL_STEER_LEFT",
+      "x": 1920,
+      "y": 480
+    },
+    {
+      "id": "wheel_right",
+      "kind": "action",
+      "binding": "WHEEL_STEER_RIGHT",
+      "x": 0,
+      "y": 600
+    },
+    {
+      "id": "throttle_up",
+      "kind": "action",
+      "binding": "THROTTLE_UP",
+      "x": 120,
+      "y": 600
+    },
+    {
+      "id": "pan_up",
+      "kind": "action",
+      "binding": "SCROLL_VIEW_UP",
+      "x": 240,
+      "y": 600
+    },
+    {
+      "id": "list_up",
+      "kind": "action",
+      "binding": "SCROLL_ICONS_UP",
+      "x": 360,
+      "y": 600
+    },
+    {
+      "id": "throttle_down",
+      "kind": "action",
+      "binding": "THROTTLE_DOWN",
+      "x": 480,
+      "y": 600
+    },
+    {
+      "id": "pan_down",
+      "kind": "action",
+      "binding": "SCROLL_VIEW_DOWN",
+      "x": 600,
+      "y": 600
+    },
+    {
+      "id": "list_down",
+      "kind": "action",
+      "binding": "SCROLL_ICONS_DOWN",
+      "x": 720,
+      "y": 600
+    },
+    {
+      "id": "ag_left",
+      "kind": "action",
+      "binding": "AGROUP_SELECT_PREV",
+      "x": 840,
+      "y": 600
+    },
+    {
+      "id": "vessel_left",
+      "kind": "action",
+      "binding": "FOCUS_PREV_VESSEL",
+      "x": 960,
+      "y": 600
+    },
+    {
+      "id": "ag_right",
+      "kind": "action",
+      "binding": "AGROUP_SELECT_NEXT",
+      "x": 1080,
+      "y": 600
+    },
+    {
+      "id": "vessel_right",
+      "kind": "action",
+      "binding": "FOCUS_NEXT_VESSEL",
+      "x": 1200,
+      "y": 600
+    },
+    {
+      "id": "walk_back",
+      "kind": "action",
+      "binding": "EVA_back",
+      "x": 1320,
+      "y": 600
+    },
+    {
+      "id": "walk_left",
+      "kind": "action",
+      "binding": "EVA_left",
+      "x": 1440,
+      "y": 600
+    },
+    {
+      "id": "walk_right",
+      "kind": "action",
+      "binding": "EVA_right",
+      "x": 1560,
+      "y": 600
+    },
+    {
+      "id": "turnLeft",
+      "kind": "action",
+      "binding": "EVA_yaw_left",
+      "x": 1680,
+      "y": 600
+    },
+    {
+      "id": "turnRight",
+      "kind": "action",
+      "binding": "EVA_yaw_right",
+      "x": 1800,
+      "y": 600
+    },
+    {
+      "id": "jump",
+      "kind": "action",
+      "binding": "EVA_Jump",
+      "x": 1920,
+      "y": 600
+    },
+    {
+      "id": "run",
+      "kind": "action",
+      "binding": "EVA_Run",
+      "x": 0,
+      "y": 720
+    },
+    {
+      "id": "evaMode",
+      "kind": "action",
+      "binding": "EVA_ToggleMovementMode",
+      "x": 120,
+      "y": 720
+    },
+    {
+      "id": "evaLights",
+      "kind": "action",
+      "binding": "EVA_Lights",
+      "x": 240,
+      "y": 720
+    },
+    {
+      "id": "construction",
+      "kind": "action",
+      "binding": "EVA_CONSTRUCTION_MODE_TOGGLE",
+      "x": 360,
+      "y": 720
+    },
+    {
+      "id": "use",
+      "kind": "action",
+      "binding": "EVA_Use",
+      "x": 480,
+      "y": 720
+    },
+    {
+      "id": "orient",
+      "kind": "action",
+      "binding": "EVA_Orient",
+      "x": 600,
+      "y": 720
+    },
+    {
+      "id": "pack_up",
+      "kind": "action",
+      "binding": "EVA_Pack_up",
+      "x": 720,
+      "y": 720
+    },
+    {
+      "id": "pack_down",
+      "kind": "action",
+      "binding": "EVA_Pack_down",
+      "x": 840,
+      "y": 720
+    },
+    {
+      "id": "pack_left",
+      "kind": "action",
+      "binding": "EVA_Pack_left",
+      "x": 960,
+      "y": 720
+    },
+    {
+      "id": "pack_right",
+      "kind": "action",
+      "binding": "EVA_Pack_right",
+      "x": 1080,
+      "y": 720
+    },
+    {
+      "id": "pack_forward",
+      "kind": "action",
+      "binding": "EVA_Pack_forward",
+      "x": 1200,
+      "y": 720
+    },
+    {
+      "id": "pack_back",
+      "kind": "action",
+      "binding": "EVA_Pack_back",
+      "x": 1320,
+      "y": 720
+    },
+    {
+      "id": "coord",
+      "kind": "action",
+      "binding": "Editor_coordSystem",
+      "x": 1440,
+      "y": 720
+    },
+    {
+      "id": "fine",
+      "kind": "action",
+      "binding": "Editor_fineTweak",
+      "x": 1560,
+      "y": 720
+    },
+    {
+      "id": "zoomMod",
+      "kind": "action",
+      "binding": "Editor_zoomScrollModifier",
+      "x": 1680,
+      "y": 720
+    },
+    {
+      "id": "part_pitchUp",
+      "kind": "action",
+      "binding": "Editor_pitchUp",
+      "x": 1800,
+      "y": 720
+    },
+    {
+      "id": "part_pitchDown",
+      "kind": "action",
+      "binding": "Editor_pitchDown",
+      "x": 1920,
+      "y": 720
+    },
+    {
+      "id": "part_yawLeft",
+      "kind": "action",
+      "binding": "Editor_yawLeft",
+      "x": 0,
+      "y": 840
+    },
+    {
+      "id": "part_yawRight",
+      "kind": "action",
+      "binding": "Editor_yawRight",
+      "x": 120,
+      "y": 840
+    },
+    {
+      "id": "part_rollLeft",
+      "kind": "action",
+      "binding": "Editor_rollLeft",
+      "x": 240,
+      "y": 840
+    },
+    {
+      "id": "part_rollRight",
+      "kind": "action",
+      "binding": "Editor_rollRight",
+      "x": 360,
+      "y": 840
+    },
+    {
+      "id": "resetPart",
+      "kind": "action",
+      "binding": "Editor_resetRotation",
+      "x": 480,
+      "y": 840
+    },
+    {
+      "id": "mouseLook",
+      "kind": "action",
+      "binding": "CAMERA_MOUSE_TOGGLE",
+      "x": 600,
+      "y": 840
+    },
+    {
+      "id": "zoom_IN",
+      "kind": "action",
+      "binding": "ZOOM_IN",
+      "x": 720,
+      "y": 840
+    },
+    {
+      "id": "zoom_OUT",
+      "kind": "action",
+      "binding": "ZOOM_OUT",
+      "x": 840,
+      "y": 840
+    },
+    {
+      "id": "look_up",
+      "kind": "action",
+      "binding": "CAMERA_ORBIT_UP",
+      "x": 960,
+      "y": 840
+    },
+    {
+      "id": "look_right",
+      "kind": "action",
+      "binding": "CAMERA_ORBIT_RIGHT",
+      "x": 1080,
+      "y": 840
+    },
+    {
+      "id": "look_down",
+      "kind": "action",
+      "binding": "CAMERA_ORBIT_DOWN",
+      "x": 1200,
+      "y": 840
+    },
+    {
+      "id": "look_left",
+      "kind": "action",
+      "binding": "CAMERA_ORBIT_LEFT",
+      "x": 1320,
+      "y": 840
+    },
+    {
+      "id": "resetView",
+      "kind": "action",
+      "binding": "CAMERA_RESET",
+      "x": 1440,
+      "y": 840
+    },
+    {
+      "id": "screenshot",
+      "kind": "action",
+      "binding": "TAKE_SCREENSHOT",
+      "x": 1560,
+      "y": 840
+    },
+    {
+      "id": "modifier",
+      "kind": "action",
+      "binding": "MODIFIER_KEY",
+      "x": 1680,
+      "y": 840
+    },
+    {
+      "id": "report",
+      "kind": "action",
+      "binding": "TOGGLE_STATUS_SCREEN",
+      "x": 1800,
+      "y": 840
+    },
+    {
+      "id": "tags",
+      "kind": "action",
+      "binding": "TOGGLE_LABELS",
+      "x": 1920,
+      "y": 840
+    },
+    {
+      "id": "heat",
+      "kind": "action",
+      "binding": "TOGGLE_TEMP_GAUGES",
+      "x": 0,
+      "y": 960
+    },
+    {
+      "id": "thermal",
+      "kind": "action",
+      "binding": "TOGGLE_TEMP_OVERLAY",
+      "x": 120,
+      "y": 960
+    },
+    {
+      "id": "force",
+      "kind": "action",
+      "binding": "TOGGLE_FLIGHT_FORCES",
+      "x": 240,
+      "y": 960
+    },
+    {
+      "id": "navigator",
+      "kind": "action",
+      "binding": "TOGGLE_SPACENAV_FLIGHT_CONTROL",
+      "x": 360,
+      "y": 960
+    },
+    {
+      "id": "rollLock",
+      "kind": "action",
+      "binding": "TOGGLE_SPACENAV_ROLL_LOCK",
+      "x": 480,
+      "y": 960
+    },
+    {
+      "id": "key_Escape",
+      "kind": "key",
+      "binding": "Escape",
+      "x": 600,
+      "y": 960
+    },
+    {
+      "id": "key_F1",
+      "kind": "key",
+      "binding": "F1",
+      "x": 720,
+      "y": 960
+    },
+    {
+      "id": "key_F2",
+      "kind": "key",
+      "binding": "F2",
+      "x": 840,
+      "y": 960
+    },
+    {
+      "id": "key_F3",
+      "kind": "key",
+      "binding": "F3",
+      "x": 960,
+      "y": 960
+    },
+    {
+      "id": "key_F4",
+      "kind": "key",
+      "binding": "F4",
+      "x": 1080,
+      "y": 960
+    },
+    {
+      "id": "key_F5",
+      "kind": "key",
+      "binding": "F5",
+      "x": 1200,
+      "y": 960
+    },
+    {
+      "id": "key_F6",
+      "kind": "key",
+      "binding": "F6",
+      "x": 1320,
+      "y": 960
+    },
+    {
+      "id": "key_F7",
+      "kind": "key",
+      "binding": "F7",
+      "x": 1440,
+      "y": 960
+    },
+    {
+      "id": "key_F8",
+      "kind": "key",
+      "binding": "F8",
+      "x": 1560,
+      "y": 960
+    },
+    {
+      "id": "key_F9",
+      "kind": "key",
+      "binding": "F9",
+      "x": 1680,
+      "y": 960
+    },
+    {
+      "id": "key_F10",
+      "kind": "key",
+      "binding": "F10",
+      "x": 1800,
+      "y": 960
+    },
+    {
+      "id": "key_F11",
+      "kind": "key",
+      "binding": "F11",
+      "x": 1920,
+      "y": 960
+    },
+    {
+      "id": "key_F12",
+      "kind": "key",
+      "binding": "F12",
+      "x": 0,
+      "y": 1080
+    },
+    {
+      "id": "key_Print",
+      "kind": "key",
+      "binding": "Print",
+      "x": 120,
+      "y": 1080
+    },
+    {
+      "id": "key_ScrollLock",
+      "kind": "key",
+      "binding": "ScrollLock",
+      "x": 240,
+      "y": 1080
+    },
+    {
+      "id": "key_Pause",
+      "kind": "key",
+      "binding": "Pause",
+      "x": 360,
+      "y": 1080
+    },
+    {
+      "id": "key_BackQuote",
+      "kind": "key",
+      "binding": "BackQuote",
+      "x": 480,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha1",
+      "kind": "key",
+      "binding": "Alpha1",
+      "x": 600,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha2",
+      "kind": "key",
+      "binding": "Alpha2",
+      "x": 720,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha3",
+      "kind": "key",
+      "binding": "Alpha3",
+      "x": 840,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha4",
+      "kind": "key",
+      "binding": "Alpha4",
+      "x": 960,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha5",
+      "kind": "key",
+      "binding": "Alpha5",
+      "x": 1080,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha6",
+      "kind": "key",
+      "binding": "Alpha6",
+      "x": 1200,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha7",
+      "kind": "key",
+      "binding": "Alpha7",
+      "x": 1320,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha8",
+      "kind": "key",
+      "binding": "Alpha8",
+      "x": 1440,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha9",
+      "kind": "key",
+      "binding": "Alpha9",
+      "x": 1560,
+      "y": 1080
+    },
+    {
+      "id": "key_Alpha0",
+      "kind": "key",
+      "binding": "Alpha0",
+      "x": 1680,
+      "y": 1080
+    },
+    {
+      "id": "key_Minus",
+      "kind": "key",
+      "binding": "Minus",
+      "x": 1800,
+      "y": 1080
+    },
+    {
+      "id": "key_Equals",
+      "kind": "key",
+      "binding": "Equals",
+      "x": 1920,
+      "y": 1080
+    },
+    {
+      "id": "key_Backspace",
+      "kind": "key",
+      "binding": "Backspace",
+      "x": 0,
+      "y": 1200
+    },
+    {
+      "id": "key_Insert",
+      "kind": "key",
+      "binding": "Insert",
+      "x": 120,
+      "y": 1200
+    },
+    {
+      "id": "key_Home",
+      "kind": "key",
+      "binding": "Home",
+      "x": 240,
+      "y": 1200
+    },
+    {
+      "id": "key_PageUp",
+      "kind": "key",
+      "binding": "PageUp",
+      "x": 360,
+      "y": 1200
+    },
+    {
+      "id": "key_Delete",
+      "kind": "key",
+      "binding": "Delete",
+      "x": 480,
+      "y": 1200
+    },
+    {
+      "id": "key_End",
+      "kind": "key",
+      "binding": "End",
+      "x": 600,
+      "y": 1200
+    },
+    {
+      "id": "key_PageDown",
+      "kind": "key",
+      "binding": "PageDown",
+      "x": 720,
+      "y": 1200
+    },
+    {
+      "id": "key_Tab",
+      "kind": "key",
+      "binding": "Tab",
+      "x": 840,
+      "y": 1200
+    },
+    {
+      "id": "key_Q",
+      "kind": "key",
+      "binding": "Q",
+      "x": 960,
+      "y": 1200
+    },
+    {
+      "id": "key_W",
+      "kind": "key",
+      "binding": "W",
+      "x": 1080,
+      "y": 1200
+    },
+    {
+      "id": "key_E",
+      "kind": "key",
+      "binding": "E",
+      "x": 1200,
+      "y": 1200
+    },
+    {
+      "id": "key_R",
+      "kind": "key",
+      "binding": "R",
+      "x": 1320,
+      "y": 1200
+    },
+    {
+      "id": "key_T",
+      "kind": "key",
+      "binding": "T",
+      "x": 1440,
+      "y": 1200
+    },
+    {
+      "id": "key_Y",
+      "kind": "key",
+      "binding": "Y",
+      "x": 1560,
+      "y": 1200
+    },
+    {
+      "id": "key_U",
+      "kind": "key",
+      "binding": "U",
+      "x": 1680,
+      "y": 1200
+    },
+    {
+      "id": "key_I",
+      "kind": "key",
+      "binding": "I",
+      "x": 1800,
+      "y": 1200
+    },
+    {
+      "id": "key_O",
+      "kind": "key",
+      "binding": "O",
+      "x": 1920,
+      "y": 1200
+    },
+    {
+      "id": "key_P",
+      "kind": "key",
+      "binding": "P",
+      "x": 0,
+      "y": 1320
+    },
+    {
+      "id": "key_A",
+      "kind": "key",
+      "binding": "A",
+      "x": 120,
+      "y": 1320
+    },
+    {
+      "id": "key_S",
+      "kind": "key",
+      "binding": "S",
+      "x": 240,
+      "y": 1320
+    },
+    {
+      "id": "key_D",
+      "kind": "key",
+      "binding": "D",
+      "x": 360,
+      "y": 1320
+    },
+    {
+      "id": "key_F",
+      "kind": "key",
+      "binding": "F",
+      "x": 480,
+      "y": 1320
+    },
+    {
+      "id": "key_G",
+      "kind": "key",
+      "binding": "G",
+      "x": 600,
+      "y": 1320
+    },
+    {
+      "id": "key_H",
+      "kind": "key",
+      "binding": "H",
+      "x": 720,
+      "y": 1320
+    },
+    {
+      "id": "key_J",
+      "kind": "key",
+      "binding": "J",
+      "x": 840,
+      "y": 1320
+    },
+    {
+      "id": "key_K",
+      "kind": "key",
+      "binding": "K",
+      "x": 960,
+      "y": 1320
+    },
+    {
+      "id": "key_L",
+      "kind": "key",
+      "binding": "L",
+      "x": 1080,
+      "y": 1320
+    },
+    {
+      "id": "key_Z",
+      "kind": "key",
+      "binding": "Z",
+      "x": 1200,
+      "y": 1320
+    },
+    {
+      "id": "key_X",
+      "kind": "key",
+      "binding": "X",
+      "x": 1320,
+      "y": 1320
+    },
+    {
+      "id": "key_C",
+      "kind": "key",
+      "binding": "C",
+      "x": 1440,
+      "y": 1320
+    },
+    {
+      "id": "key_V",
+      "kind": "key",
+      "binding": "V",
+      "x": 1560,
+      "y": 1320
+    },
+    {
+      "id": "key_B",
+      "kind": "key",
+      "binding": "B",
+      "x": 1680,
+      "y": 1320
+    },
+    {
+      "id": "key_N",
+      "kind": "key",
+      "binding": "N",
+      "x": 1800,
+      "y": 1320
+    },
+    {
+      "id": "key_M",
+      "kind": "key",
+      "binding": "M",
+      "x": 1920,
+      "y": 1320
+    },
+    {
+      "id": "key_LeftBracket",
+      "kind": "key",
+      "binding": "LeftBracket",
+      "x": 0,
+      "y": 1440
+    },
+    {
+      "id": "key_RightBracket",
+      "kind": "key",
+      "binding": "RightBracket",
+      "x": 120,
+      "y": 1440
+    },
+    {
+      "id": "key_Backslash",
+      "kind": "key",
+      "binding": "Backslash",
+      "x": 240,
+      "y": 1440
+    },
+    {
+      "id": "key_Semicolon",
+      "kind": "key",
+      "binding": "Semicolon",
+      "x": 360,
+      "y": 1440
+    },
+    {
+      "id": "key_Quote",
+      "kind": "key",
+      "binding": "Quote",
+      "x": 480,
+      "y": 1440
+    },
+    {
+      "id": "key_Comma",
+      "kind": "key",
+      "binding": "Comma",
+      "x": 600,
+      "y": 1440
+    },
+    {
+      "id": "key_Period",
+      "kind": "key",
+      "binding": "Period",
+      "x": 720,
+      "y": 1440
+    },
+    {
+      "id": "key_Slash",
+      "kind": "key",
+      "binding": "Slash",
+      "x": 840,
+      "y": 1440
+    },
+    {
+      "id": "key_CapsLock",
+      "kind": "key",
+      "binding": "CapsLock",
+      "x": 960,
+      "y": 1440
+    },
+    {
+      "id": "key_Return",
+      "kind": "key",
+      "binding": "Return",
+      "x": 1080,
+      "y": 1440
+    },
+    {
+      "id": "key_Space",
+      "kind": "key",
+      "binding": "Space",
+      "x": 1200,
+      "y": 1440
+    },
+    {
+      "id": "key_Menu",
+      "kind": "key",
+      "binding": "Menu",
+      "x": 1320,
+      "y": 1440
+    },
+    {
+      "id": "key_LeftShift",
+      "kind": "key",
+      "binding": "LeftShift",
+      "x": 1440,
+      "y": 1440
+    },
+    {
+      "id": "key_LeftControl",
+      "kind": "key",
+      "binding": "LeftControl",
+      "x": 1560,
+      "y": 1440
+    },
+    {
+      "id": "key_LeftAlt",
+      "kind": "key",
+      "binding": "LeftAlt",
+      "x": 1680,
+      "y": 1440
+    },
+    {
+      "id": "key_LeftWindows",
+      "kind": "key",
+      "binding": "LeftWindows",
+      "x": 1800,
+      "y": 1440
+    },
+    {
+      "id": "key_RightShift",
+      "kind": "key",
+      "binding": "RightShift",
+      "x": 1920,
+      "y": 1440
+    },
+    {
+      "id": "key_RightControl",
+      "kind": "key",
+      "binding": "RightControl",
+      "x": 0,
+      "y": 1560
+    },
+    {
+      "id": "key_RightAlt",
+      "kind": "key",
+      "binding": "RightAlt",
+      "x": 120,
+      "y": 1560
+    },
+    {
+      "id": "key_RightWindows",
+      "kind": "key",
+      "binding": "RightWindows",
+      "x": 240,
+      "y": 1560
+    },
+    {
+      "id": "key_LeftArrow",
+      "kind": "key",
+      "binding": "LeftArrow",
+      "x": 360,
+      "y": 1560
+    },
+    {
+      "id": "key_UpArrow",
+      "kind": "key",
+      "binding": "UpArrow",
+      "x": 480,
+      "y": 1560
+    },
+    {
+      "id": "key_RightArrow",
+      "kind": "key",
+      "binding": "RightArrow",
+      "x": 600,
+      "y": 1560
+    },
+    {
+      "id": "key_DownArrow",
+      "kind": "key",
+      "binding": "DownArrow",
+      "x": 720,
+      "y": 1560
+    },
+    {
+      "id": "key_Numlock",
+      "kind": "key",
+      "binding": "Numlock",
+      "x": 840,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad0",
+      "kind": "key",
+      "binding": "Keypad0",
+      "x": 960,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad1",
+      "kind": "key",
+      "binding": "Keypad1",
+      "x": 1080,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad2",
+      "kind": "key",
+      "binding": "Keypad2",
+      "x": 1200,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad3",
+      "kind": "key",
+      "binding": "Keypad3",
+      "x": 1320,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad4",
+      "kind": "key",
+      "binding": "Keypad4",
+      "x": 1440,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad5",
+      "kind": "key",
+      "binding": "Keypad5",
+      "x": 1560,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad6",
+      "kind": "key",
+      "binding": "Keypad6",
+      "x": 1680,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad7",
+      "kind": "key",
+      "binding": "Keypad7",
+      "x": 1800,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad8",
+      "kind": "key",
+      "binding": "Keypad8",
+      "x": 1920,
+      "y": 1560
+    },
+    {
+      "id": "key_Keypad9",
+      "kind": "key",
+      "binding": "Keypad9",
+      "x": 0,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadDivide",
+      "kind": "key",
+      "binding": "KeypadDivide",
+      "x": 120,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadMultiply",
+      "kind": "key",
+      "binding": "KeypadMultiply",
+      "x": 240,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadPlus",
+      "kind": "key",
+      "binding": "KeypadPlus",
+      "x": 360,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadMinus",
+      "kind": "key",
+      "binding": "KeypadMinus",
+      "x": 480,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadPeriod",
+      "kind": "key",
+      "binding": "KeypadPeriod",
+      "x": 600,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadEnter",
+      "kind": "key",
+      "binding": "KeypadEnter",
+      "x": 720,
+      "y": 1680
+    },
+    {
+      "id": "key_Clear",
+      "kind": "key",
+      "binding": "Clear",
+      "x": 840,
+      "y": 1680
+    },
+    {
+      "id": "key_F13",
+      "kind": "key",
+      "binding": "F13",
+      "x": 960,
+      "y": 1680
+    },
+    {
+      "id": "key_F14",
+      "kind": "key",
+      "binding": "F14",
+      "x": 1080,
+      "y": 1680
+    },
+    {
+      "id": "key_F15",
+      "kind": "key",
+      "binding": "F15",
+      "x": 1200,
+      "y": 1680
+    },
+    {
+      "id": "key_Help",
+      "kind": "key",
+      "binding": "Help",
+      "x": 1320,
+      "y": 1680
+    },
+    {
+      "id": "key_SysReq",
+      "kind": "key",
+      "binding": "SysReq",
+      "x": 1440,
+      "y": 1680
+    },
+    {
+      "id": "key_Break",
+      "kind": "key",
+      "binding": "Break",
+      "x": 1560,
+      "y": 1680
+    },
+    {
+      "id": "key_AltGr",
+      "kind": "key",
+      "binding": "AltGr",
+      "x": 1680,
+      "y": 1680
+    },
+    {
+      "id": "key_KeypadEquals",
+      "kind": "key",
+      "binding": "KeypadEquals",
+      "x": 1800,
+      "y": 1680
+    },
+    {
+      "id": "key_LeftCommand",
+      "kind": "key",
+      "binding": "LeftCommand",
+      "x": 1920,
+      "y": 1680
+    },
+    {
+      "id": "key_LeftApple",
+      "kind": "key",
+      "binding": "LeftApple",
+      "x": 0,
+      "y": 1800
+    },
+    {
+      "id": "key_RightCommand",
+      "kind": "key",
+      "binding": "RightCommand",
+      "x": 120,
+      "y": 1800
+    },
+    {
+      "id": "key_RightApple",
+      "kind": "key",
+      "binding": "RightApple",
+      "x": 240,
+      "y": 1800
+    },
+    {
+      "id": "key_Exclaim",
+      "kind": "key",
+      "binding": "Exclaim",
+      "x": 360,
+      "y": 1800
+    },
+    {
+      "id": "key_DoubleQuote",
+      "kind": "key",
+      "binding": "DoubleQuote",
+      "x": 480,
+      "y": 1800
+    },
+    {
+      "id": "key_Hash",
+      "kind": "key",
+      "binding": "Hash",
+      "x": 600,
+      "y": 1800
+    },
+    {
+      "id": "key_Dollar",
+      "kind": "key",
+      "binding": "Dollar",
+      "x": 720,
+      "y": 1800
+    },
+    {
+      "id": "key_Percent",
+      "kind": "key",
+      "binding": "Percent",
+      "x": 840,
+      "y": 1800
+    },
+    {
+      "id": "key_Ampersand",
+      "kind": "key",
+      "binding": "Ampersand",
+      "x": 960,
+      "y": 1800
+    },
+    {
+      "id": "key_LeftParen",
+      "kind": "key",
+      "binding": "LeftParen",
+      "x": 1080,
+      "y": 1800
+    },
+    {
+      "id": "key_RightParen",
+      "kind": "key",
+      "binding": "RightParen",
+      "x": 1200,
+      "y": 1800
+    },
+    {
+      "id": "key_Asterisk",
+      "kind": "key",
+      "binding": "Asterisk",
+      "x": 1320,
+      "y": 1800
+    },
+    {
+      "id": "key_Plus",
+      "kind": "key",
+      "binding": "Plus",
+      "x": 1440,
+      "y": 1800
+    },
+    {
+      "id": "key_Colon",
+      "kind": "key",
+      "binding": "Colon",
+      "x": 1560,
+      "y": 1800
+    },
+    {
+      "id": "key_Less",
+      "kind": "key",
+      "binding": "Less",
+      "x": 1680,
+      "y": 1800
+    },
+    {
+      "id": "key_Greater",
+      "kind": "key",
+      "binding": "Greater",
+      "x": 1800,
+      "y": 1800
+    },
+    {
+      "id": "key_Question",
+      "kind": "key",
+      "binding": "Question",
+      "x": 1920,
+      "y": 1800
+    },
+    {
+      "id": "key_At",
+      "kind": "key",
+      "binding": "At",
+      "x": 0,
+      "y": 1920
+    },
+    {
+      "id": "key_Caret",
+      "kind": "key",
+      "binding": "Caret",
+      "x": 120,
+      "y": 1920
+    },
+    {
+      "id": "key_Underscore",
+      "kind": "key",
+      "binding": "Underscore",
+      "x": 240,
+      "y": 1920
+    },
+    {
+      "id": "key_LeftCurlyBracket",
+      "kind": "key",
+      "binding": "LeftCurlyBracket",
+      "x": 360,
+      "y": 1920
+    },
+    {
+      "id": "key_Pipe",
+      "kind": "key",
+      "binding": "Pipe",
+      "x": 480,
+      "y": 1920
+    },
+    {
+      "id": "key_RightCurlyBracket",
+      "kind": "key",
+      "binding": "RightCurlyBracket",
+      "x": 600,
+      "y": 1920
+    },
+    {
+      "id": "key_Tilde",
+      "kind": "key",
+      "binding": "Tilde",
+      "x": 720,
+      "y": 1920
+    },
+    {
+      "id": "layer_face",
+      "kind": "layer",
+      "binding": "",
+      "x": 840,
+      "y": 1920
+    },
+    {
+      "id": "layer_pressed",
+      "kind": "layer",
+      "binding": "",
+      "x": 960,
+      "y": 1920
+    },
+    {
+      "id": "layer_rim",
+      "kind": "layer",
+      "binding": "",
+      "x": 1080,
+      "y": 1920
+    },
+    {
+      "id": "layer_led",
+      "kind": "layer",
+      "binding": "",
+      "x": 1200,
+      "y": 1920
+    },
+    {
+      "id": "layer_halo",
+      "kind": "layer",
+      "binding": "",
+      "x": 1320,
+      "y": 1920
+    },
+    {
+      "id": "layer_stickRing",
+      "kind": "layer",
+      "binding": "",
+      "x": 1440,
+      "y": 1920
+    },
+    {
+      "id": "layer_stickKnob",
+      "kind": "layer",
+      "binding": "",
+      "x": 1560,
+      "y": 1920
+    },
+    {
+      "id": "layer_throttleGrip",
+      "kind": "layer",
+      "binding": "",
+      "x": 1680,
+      "y": 1920
+    },
+    {
+      "id": "layer_square",
+      "kind": "layer",
+      "binding": "",
+      "x": 1800,
+      "y": 1920
+    },
+    {
+      "id": "layer_squareRim",
+      "kind": "layer",
+      "binding": "",
+      "x": 1920,
+      "y": 1920
+    }
+  ]
+}

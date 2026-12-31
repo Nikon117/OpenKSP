@@ -1,0 +1,15 @@
+--- a/mono/mini/mini-arm64.c
++++ b/mono/mini/mini-arm64.c
+@@ -4977,7 +4977,11 @@ mono_arch_build_imt_trampoline (MonoVTable *vtable, MonoDomain *domain, MonoIMTCheckItem **imt_entries, int count,
+ 	}
+ #endif
+ 
+-	buf_len = 0;
++	/* On Android a tagged pointer may need all four MOV instructions.
++	 * The per-entry bounds below can then be exact. Keep one instruction
++	 * spare for the strict end-of-emission check, for both allocators.
++	 * Never strip address bits from the key or the target. */
++	buf_len = 4;
+ 	for (i = 0; i < count; ++i) {
+ 		MonoIMTCheckItem *item = imt_entries [i];
+ 		if (item->is_equals) {

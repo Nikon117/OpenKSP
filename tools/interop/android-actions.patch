@@ -1,0 +1,114 @@
+--- a/mono/mini/mini-posix.c
++++ b/mono/mini/mini-posix.c
+@@ -289,10 +289,52 @@
+ 	mono_chain_signal (MONO_SIG_HANDLER_PARAMS);
+ }
+ 
++#if defined (ANDROID)
++/* Unity and ART own the process.  Retain their actions independently of
++ * Mono's optional dispatch chaining.  A later registration takes priority. */
++static struct {
++	struct sigaction host;
++	struct sigaction runtime;
++	gboolean installed;
++} android_actions [NSIG];
++
++static void
++android_install_action (int signo, struct sigaction *action, struct sigaction *previous)
++{
++	if (sigaction (signo, action, previous) == -1)
++		g_error ("Could not install signal action %d", signo);
++	android_actions [signo].host = *previous;
++	android_actions [signo].runtime = *action;
++	android_actions [signo].installed = TRUE;
++}
++
++static void
++android_restore_action (int signo)
++{
++	struct sigaction current;
++	const struct sigaction *runtime = &android_actions [signo].runtime;
++	if (!android_actions [signo].installed)
++		return;
++	if (sigaction (signo, NULL, &current) == -1) {
++		g_warning ("Could not query signal action %d", signo);
++		return;
++	}
++	if (((current.sa_flags ^ runtime->sa_flags) & SA_SIGINFO) == 0 &&
++	    ((current.sa_flags & SA_SIGINFO) ? current.sa_sigaction == runtime->sa_sigaction :
++	                                       current.sa_handler == runtime->sa_handler)) {
++		if (sigaction (signo, &android_actions [signo].host, NULL) == -1) {
++			g_warning ("Could not restore signal action %d", signo);
++			return;
++		}
++	}
++	android_actions [signo].installed = FALSE;
++}
++#endif
++
+ static void
+ add_signal_handler (int signo, gpointer handler, int flags)
+ {
+-	struct sigaction sa;
++	struct sigaction sa = { 0 };
+ 	struct sigaction previous_sa;
+ 
+ #ifdef MONO_ARCH_USE_SIGACTION
+@@ -331,7 +373,11 @@
+ 	sigemptyset (&sa.sa_mask);
+ 	sa.sa_flags = flags;
+ #endif
++#if defined (ANDROID)
++	android_install_action (signo, &sa, &previous_sa);
++#else
+ 	g_assert (sigaction (signo, &sa, &previous_sa) != -1);
++#endif
+ 
+ 	/* if there was already a handler in place for this signal, store it */
+ 	if (! (previous_sa.sa_flags & SA_SIGINFO) &&
+@@ -346,6 +392,9 @@
+ static void
+ remove_signal_handler (int signo)
+ {
++#if defined (ANDROID)
++	android_restore_action (signo);
++#else
+ 	struct sigaction sa;
+ 	struct sigaction *saved_action = get_saved_signal_handler (signo, TRUE);
+ 
+@@ -358,6 +407,7 @@
+ 	} else {
+ 		g_assert (sigaction (signo, saved_action, NULL) != -1);
+ 	}
++#endif
+ }
+ 
+ void
+@@ -388,7 +438,17 @@
+ 	sigaddset (&signal_set, SIGCHLD);
+ 	sigprocmask (SIG_UNBLOCK, &signal_set, NULL);
+ 
++#if defined (ANDROID)
++	{
++		struct sigaction ignore = { 0 }, previous;
++		ignore.sa_handler = SIG_IGN;
++		sigemptyset (&ignore.sa_mask);
++		ignore.sa_flags = SA_RESTART;
++		android_install_action (SIGPIPE, &ignore, &previous);
++	}
++#else
+ 	signal (SIGPIPE, SIG_IGN);
++#endif
+ 
+ 	add_signal_handler (SIGABRT, sigabrt_signal_handler, 0);
+ 
+@@ -420,6 +480,9 @@
+ 	remove_signal_handler (SIGABRT);
+ 
+ 	remove_signal_handler (SIGSEGV);
++#if defined (ANDROID)
++	remove_signal_handler (SIGPIPE);
++#endif
+ 
+ 	free_saved_signal_handlers ();
+ }
